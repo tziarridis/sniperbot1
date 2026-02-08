@@ -1,0 +1,5 @@
+{
+  "name": "Solana Turbo Sniper Dashboard",
+  "description": "A high-performance Solana sniper bot interface featuring real-time token monitoring, AI-powered rug-pull detection using Gemini, and a professional-grade trading dashboard.",
+  "requestFramePermissions": []
+}
